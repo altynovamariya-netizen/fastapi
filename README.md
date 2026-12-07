@@ -1,4 +1,4 @@
-# FastAPI: ToDo и сокращение ссылок
+# FastAPI: ToDo и ShortURL
 
 В проекте реализованы два микросервиса на FastAPI с сохранением данных в SQLite:
 
